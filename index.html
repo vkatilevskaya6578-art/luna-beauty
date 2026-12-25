@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUNA BEAUTY — Студия красоты</title>
+    <meta name="description" content="Демонстрационный сайт студии красоты LUNA BEAUTY">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <a href="#home" class="logo">LUNA <span>BEAUTY</span></a>
+
+        <nav>
+            <a href="#home">Главная</a>
+            <a href="#services">Услуги</a>
+            <a href="#about">О нас</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <a href="#contacts" class="btn header-btn">Записаться</a>
+    </header>
+
+    <main>
+
+        <!-- Главный экран -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">СТУДИЯ КРАСОТЫ</p>
+
+                <h1>Красота начинается <em>с любви к себе.</em></h1>
+
+                <p class="description">
+                    Пространство, где забота о себе становится
+                    удовольствием. Подчеркните свою естественную
+                    красоту вместе с LUNA BEAUTY.
+                </p>
+
+                <a href="#contacts" class="btn">Записаться на процедуру</a>
+            </div>
+
+            <div class="photo hero-photo" role="img"
+                 aria-label="Женский портрет в светлой студии"></div>
+        </section>
+
+        <!-- Услуги -->
+        <section class="section" id="services">
+
+            <div class="section-heading">
+                <p class="eyebrow">НАШИ УСЛУГИ</p>
+                <h2>Время для <em>себя</em></h2>
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card">
+                    <div class="photo hair-photo" role="img"
+                         aria-label="Укладка волос"></div>
+
+                    <div class="card-content">
+                        <h3>Уход за волосами</h3>
+                        <p>Стрижки, укладки и создание элегантного образа.</p>
+                        <strong class="price">от 2 000 ₽</strong>
+
+                        <a href="#contacts" class="outline-btn"
+                           data-service="Уход за волосами">
+                            Записаться
+                        </a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="photo nails-photo" role="img"
+                         aria-label="Нежный маникюр"></div>
+
+                    <div class="card-content">
+                        <h3>Маникюр</h3>
+                        <p>Аккуратный уход и безупречный дизайн ногтей.</p>
+                        <strong class="price">от 1 800 ₽</strong>
+
+                        <a href="#contacts" class="outline-btn"
+                           data-service="Маникюр">
+                            Записаться
+                        </a>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <div class="photo makeup-photo" role="img"
+                         aria-label="Нанесение макияжа"></div>
+
+                    <div class="card-content">
+                        <h3>Макияж</h3>
+                        <p>Дневные и вечерние образы для особенных моментов.</p>
+                        <strong class="price">от 2 500 ₽</strong>
+
+                        <a href="#contacts" class="outline-btn"
+                           data-service="Макияж">
+                            Записаться
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="demo-note">Цены указаны для демонстрации.</p>
+        </section>
+
+        <!-- О салоне -->
+        <section class="about section" id="about">
+
+            <div class="photo salon-photo" role="img"
+                 aria-label="Интерьер студии красоты"></div>
+
+            <div class="about-content">
+                <p class="eyebrow">О LUNA BEAUTY</p>
+                <h2>Место вашей <em>силы и красоты</em></h2>
+
+                <p>
+                    LUNA BEAUTY — концепция уютной студии красоты,
+                    где каждая деталь создана для вашего комфорта.
+                </p>
+
+                <p>
+                    Индивидуальный подход, внимание к деталям
+                    и атмосфера спокойствия вдохновляют
+                    на заботу о себе.
+                </p>
+
+                <a href="#services" class="outline-btn">
+                    Посмотреть услуги
+                </a>
+            </div>
+
+        </section>
+
+        <!-- Галерея -->
+        <section class="section" id="gallery">
+
+            <div class="section-heading">
+                <p class="eyebrow">ВДОХНОВЕНИЕ</p>
+                <h2>Галерея <em>красоты</em></h2>
+            </div>
+
+            <div class="gallery-grid">
+                <button type="button" class="photo gallery-photo portrait-photo"
+                        aria-label="Увеличить женский портрет"></button>
+
+                <button type="button" class="photo gallery-photo nails-photo"
+                        aria-label="Увеличить фотографию маникюра"></button>
+
+                <button type="button" class="photo gallery-photo makeup-photo"
+                        aria-label="Увеличить фотографию макияжа"></button>
+            </div>
+
+            <p class="demo-note">Демонстрационные изображения, созданные ИИ.</p>
+
+        </section>
+
+        <!-- Просмотр фотографий -->
+        <dialog id="photo-dialog" aria-label="Просмотр фотографии">
+            <button type="button" id="close-photo" aria-label="Закрыть">×</button>
+            <div id="large-photo" class="photo"></div>
+        </dialog>
+
+        <!-- Контакты и форма -->
+        <section class="section contacts" id="contacts">
+
+            <div class="contact-content">
+                <p class="eyebrow">КОНТАКТЫ</p>
+                <h2>Подарите себе <em>время</em></h2>
+
+                <p>Телефон: +7 (000) 000-00-00</p>
+                <p>Ежедневно: 10:00–20:00</p>
+                <p class="demo-note">Демонстрационные контакты.</p>
+            </div>
+
+            <form id="booking-form">
+                <h3>Записаться на процедуру</h3>
+
+                <label for="client-name">Тестовое имя</label>
+                <input id="client-name" type="text"
+                       placeholder="Введите тестовое имя" required>
+
+                <label for="service-select">Выберите услугу</label>
+                <select id="service-select" required>
+                    <option value="">Выберите услугу</option>
+                    <option>Уход за волосами</option>
+                    <option>Маникюр</option>
+                    <option>Макияж</option>
+                </select>
+
+                <label for="booking-date">Желаемая дата</label>
+                <input type="date" id="booking-date" required>
+
+                <button type="submit" class="btn">
+                    Проверить запись
+                </button>
+
+                <p id="form-message" role="status"></p>
+
+                <p class="demo-note">
+                    Демо-форма. Не вводите реальные персональные данные.
+                    Заявки не отправляются.
+                </p>
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <a class="logo" href="#home">LUNA <span>BEAUTY</span></a>
+        <p>Демонстрационный проект для портфолио.</p>
+        <a href="#home">Вернуться наверх ↑</a>
+    </footer>
+
+</body>
+</html>
